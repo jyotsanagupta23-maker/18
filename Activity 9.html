@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>A Creepy Story</title>
+    <body>
+        <style>
+            body.dark{
+                color: white;
+                background: black;
+            }
+            button {
+                display: block;
+                margin: 5px;
+            }
+            .textEntry {
+                margin-top: 12px;
+                margin-bottom: 15px;
+            }
+        </style>
+        </head>
+    <h1>The Basement</h1>
+    <p id="Story">I want to find my friend. He is hiding in the basement.</p>
+    <button onclick="godark()">Get in the mood</button>
+    <div class="textEntry">Type your name here, if you dare <input type="text" id="name"></div>
+    <button onclick="typeandscream()">Please don't click me</button>
+    <button onclick="finishthestory()">What happen!</button>
+    <script>
+        function typeandscream() {
+            var personname = document.getElementById("name").value;
+            alert("I told not to do " + personname)
+        }
+        function godark() {
+            document.body.className = "dark";
+        }
+        function finishthestory() {
+            document.getElementById("Story").innerHTML = "I carefully reached the damp dungeon.";
+        }
+    </script>
+    </body>
+</html>
